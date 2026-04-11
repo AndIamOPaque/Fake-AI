@@ -1,0 +1,118 @@
+feature,cohens_d,branch,decision
+flux_mean,0.669540870120791,"Spectral / Cepstral
+(High-freq artifacts)",KEEP — Medium + coverage
+rms_mean,0.6644034927910868,"Prosody / Temporal
+(Natural dynamics)",KEEP — Medium + coverage
+mfcc_0_mean,0.6192575588304187,"Spectral / Cepstral
+(High-freq artifacts)",KEEP — Medium + coverage
+mfcc_8_mean,0.6021229004763304,"Spectral / Cepstral
+(High-freq artifacts)",KEEP — Medium + coverage
+bandwidth_mean,0.5377766605399097,"Compression Layer
+(Phase/Codec)",KEEP — Medium + coverage
+mfcc_11_mean,0.5185292893592116,"Spectral / Cepstral
+(High-freq artifacts)",KEEP — Medium + coverage
+lfcc_18_mean,0.4807936042683104,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_0_mean,0.47759401655906064,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_0_std,0.4753835888571199,Unknown,DROP — Weak
+centroid_std,0.46590527800698206,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_6_mean,0.43822216621842647,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_7_std,0.4247649460345174,Unknown,DROP — Weak
+lfcc_11_mean,0.4089519587591338,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+jitter,0.4053536435073428,"Prosody / Temporal
+(Natural dynamics)",KEEP — Coverage rule rescue
+mfcc_1_mean,0.3947949738008608,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_5_mean,0.38080320542532703,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_1_std,0.3790570962053602,Unknown,DROP — Weak
+mfcc_3_std,0.3726360594250798,Unknown,DROP — Weak
+f0_mean,0.35294407536771144,"Prosody / Temporal
+(Natural dynamics)",KEEP — Coverage rule rescue
+zcr_std,0.34048666404362765,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+mfcc_12_std,0.31967725290896987,Unknown,DROP — Weak
+mfcc_2_std,0.3082547134684078,Unknown,DROP — Weak
+rolloff_mean,0.30758606724049437,"Compression Layer
+(Phase/Codec)",KEEP — Coverage rule rescue
+shimmer,0.3043541575481185,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+lfcc_1_mean,0.30342323174488944,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_9_std,0.29833839247961935,Unknown,DROP — Weak
+lfcc_16_mean,0.2927666747174308,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+zcr_mean,0.28880227550926657,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+flatness_std,0.28669337080884016,"Compression Layer
+(Phase/Codec)",KEEP — Coverage rule rescue
+mfcc_10_mean,0.2697069615423409,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_6_mean,0.264412482330393,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+snr_estimate,0.25270904655350707,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+lfcc_7_mean,0.2503174732307256,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_3_mean,0.2350951330634338,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_14_mean,0.23399836889904702,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_7_mean,0.22732155878856994,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_4_mean,0.1994501137883501,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_2_mean,0.19317663536039878,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_4_std,0.18702228845749816,Unknown,DROP — Weak
+flux_std,0.1812564150186265,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_13_mean,0.1809032626379974,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_17_mean,0.1663160383669455,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_5_std,0.1656450730092864,Unknown,DROP — Weak
+mfcc_3_mean,0.16211117507488743,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_2_mean,0.15130845196586165,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+noise_floor,0.14309165385115263,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+mfcc_8_std,0.13172894564638507,Unknown,DROP — Weak
+group_delay_var,0.13006807243434693,"Compression Layer
+(Phase/Codec)",DROP — Weak
+f0_std,0.1158424256469257,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
+mfcc_9_mean,0.11038224547852471,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+flatness_mean,0.10528526458518479,"Compression Layer
+(Phase/Codec)",DROP — Weak
+lfcc_8_mean,0.09651690838554206,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_12_mean,0.08181358377011384,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_19_mean,0.07818306795155902,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_12_mean,0.07736732520697949,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+centroid_mean,0.07707839421488542,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_11_std,0.06585221181824663,Unknown,DROP — Weak
+lfcc_15_mean,0.058368249924050195,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_4_mean,0.05250116312802156,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+mfcc_10_std,0.039399373725509855,Unknown,DROP — Weak
+mfcc_6_std,0.030611322355254832,Unknown,DROP — Weak
+lfcc_9_mean,0.022615444687945657,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_5_mean,0.020884446087550166,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+lfcc_10_mean,0.013976063140130236,"Spectral / Cepstral
+(High-freq artifacts)",DROP — Weak
+rms_std,0.006685032512118346,"Prosody / Temporal
+(Natural dynamics)",DROP — Weak
